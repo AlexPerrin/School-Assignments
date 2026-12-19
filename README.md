@@ -39,3 +39,8 @@ Data Structures and Algorithms: arrays, linked lists, stacks, queues, deques, as
 
 * #### ELEC 279: Introduction to Object Oriented Programming - Java
 Fundamental concepts of object-oriented programming (OOP) such as encapsulation, abstraction, classes and objects, inheritance, and polymorphic programming. It provides an introduction to basic concepts of class and pattern design. Throughout this course students will also gain experience of OOP using packages and class libraries. The students will be able to debug and test their programs as well as handle exceptions. To enhance the exposure to real-world applications, they will practise OOP in various areas of applications and with graphical user interface. 
+
+
+## License
+
+My own work is under the [MIT License](LICENSE). It does not cover the ELEC 498 capstone, which is joint work with my teammates, or third-party and course-provided material (such as GLFW, glad, FreeType, LodePNG, starter code, assignment handouts and datasets), which remains under its own terms.
